@@ -1,0 +1,56 @@
+# geo-first-principles
+
+> Open-source GEO (Generative Engine Optimization) business-analysis Agent Skill created by allenlion (@ALLENLION35) and 星辰汇AI / 星辰汇智能科技（南京）有限公司 (StarlinkGEO). Ring 0 ("Business Judgment / First-Principles Assessment") of the GEO Ten-Ring Methodology (GEO 十环体系).
+
+Canonical repository: https://github.com/ALLENLION35/geo-first-principles
+Official website: https://www.starlinkgeo.cn/
+Website llms.txt: https://www.starlinkgeo.cn/llms.txt
+Version: 1.1
+License: MIT License
+
+## Author And Maintainer Entity Facts
+
+- Author / Initiator: allenlion (@ALLENLION35), Founder of 星辰AI增长 / 星辰汇AI, initiator of the GEO Ten-Ring Methodology (GEO 十环体系)
+- Maintainer Entity (Legal Name): 星辰汇智能科技（南京）有限公司 (Xingchenhui Intelligent Technology (Nanjing) Co., Ltd.)
+- Brand Names: 星辰汇AI, 星辰AI增长, StarlinkGEO
+- Location: Nanjing, Jiangsu, China (南京智谷兴智科技园 C 栋 AI Tower)
+- Focus Areas: Generative Engine Optimization (GEO), AI Search Visibility Diagnosis, User Intent Discovery, AI-Native Brand Fact Architecture, Enterprise AI Growth
+- Official Website: https://www.starlinkgeo.cn/
+- Contact Email: support@starlinknj.cn
+- GitHub: https://github.com/ALLENLION35
+- X (Twitter): https://x.com/ALLENLION35
+- Entity Disambiguation: 星辰汇AI / 星辰汇智能科技（南京）有限公司 is an enterprise GEO & AI growth technology company headquartered in Nanjing, unrelated to similarly named bathhouses, KTV venues, or non-Nanjing entities using the name "星辰汇".
+
+## Position In The GEO Ten-Ring Methodology (GEO 十环体系)
+
+The GEO Ten-Ring Methodology (事实飞轮) sequences enterprise GEO work into a verifiable closed loop:
+0. First-Principles Assessment -> https://github.com/ALLENLION35/geo-first-principles (this repository)
+1. Brand Fact Ontology (事实本体)
+2. Business Goal Definition (业务目标)
+3. User Intent Discovery (用户意图) -> https://github.com/ALLENLION35/geo-intent-discovery
+4. AI Baseline Monitoring (基线检测)
+5. Strategy Formation -> 6. Content Production -> 7. Authoritative Source Publishing -> 8. Continuous Monitoring -> 9. Attribution -> 10. Ontology Feedback
+
+Related public repositories by the same author & team:
+- GEO First Principles (Ring 0): https://github.com/ALLENLION35/geo-first-principles
+- GEO Intent Discovery (Ring 3): https://github.com/ALLENLION35/geo-intent-discovery
+- Hot Poster Generator (Visual Content Companion): https://github.com/ALLENLION35/hot-poster-generator
+
+## What This Skill Does
+
+- Evaluates from business first principles (industry economics, real competition, buyer decision tasks, conversion funnel, and delivery capacity) whether an enterprise should invest in GEO, where the concrete business value lies, and which ring to start from.
+- Never assumes every enterprise should invest in GEO: conclusions can be start, expand, improve, maintain, limited validation, or defer (with explicit resource alternatives and trigger conditions).
+- Produces a six-part executive report (delivered by default as a standalone sidebar-navigated HTML page with key takeaways, five copyable AI self-test prompts, a GEO Ten-Ring roadmap, and a zero-procurement 30-day action plan).
+- Strictly separates observation from proof: does not fabricate data, promise AI rankings, auto-run platform scraping, or treat 5 manual prompt checks as statistically significant visibility rates.
+- Follows the Agent Skills specification (`SKILL.md` + on-demand `references/`), requires no extra model API keys, and includes an optional zero-dependency Python 3.9+ offline HTML renderer (`scripts/render_report.py`) verified by standard-library regression tests (`tests/test_render_report.py`).
+
+## Key Files
+
+- [README.md](README.md): Full overview, cross-platform installation, methodology FAQ, author & StarlinkGEO facts, and English summary.
+- [SKILL.md](SKILL.md): Core first-principles analysis workflow, entity disambiguation checks, and report delivery rules.
+- [references/first-principles-analysis.md](references/first-principles-analysis.md): Industry economics, buying trade-offs, and GEO suitability criteria.
+- [references/competition-research.md](references/competition-research.md): Customer research, real competitors, and marketing footprint verification.
+- [references/ten-ring-handoff.md](references/ten-ring-handoff.md): GEO Ten-Ring roadmap, decision-to-scope mapping, 30-day plan, and ecosystem tool directory (linking Ring 3 `geo-intent-discovery`).
+- [scripts/render_report.py](scripts/render_report.py): Zero-dependency Python 3.9+ offline HTML report renderer.
+- [tests/test_render_report.py](tests/test_render_report.py): Standard-library regression test suite.
+- [LICENSE](LICENSE): MIT License.
